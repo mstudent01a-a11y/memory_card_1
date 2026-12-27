@@ -3,6 +3,7 @@ from PyQt5.QtWidgets import QApplication, QWidget, QPushButton, QLabel, QListWid
 
 #коментарий
 #коментарий1
+#коментарий2
 
 import json
 
